@@ -1,0 +1,1429 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00ECA1F8FB3FD282E08A58D6 /* SaiboPanchuanApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EBFC5974D30B893B9247E4C /* SaiboPanchuanApp.swift */; };
+		0209A30F6EE28E795CF21B3F /* olive-3-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = A06B5CF16C63BC3591811766 /* olive-3-relief.png */; };
+		021C4601E1022E042624780D /* mokugyo-hit.wav in Resources */ = {isa = PBXBuildFile; fileRef = 088B7C0653DE6F6BED45CE3C /* mokugyo-hit.wav */; };
+		02EAF6E4EFA54BBDF4803F87 /* walnut-bing-old.wav in Resources */ = {isa = PBXBuildFile; fileRef = A0E4C3A5E4285E8717BA0D4E /* walnut-bing-old.wav */; };
+		02FF074F3FD6F27CC94F8DBE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D2681F7F1FFC5552F754DD5D /* Assets.xcassets */; };
+		04ECC81982D1204E2ED29A25 /* SharedSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4BEFE9B3647D9B023DC036C /* SharedSnapshot.swift */; };
+		05EF946251827B9F7ACE5C6A /* bead.smsh in Resources */ = {isa = PBXBuildFile; fileRef = 8290752C24516BB557604BE5 /* bead.smsh */; };
+		0CACC61206ECDFFC8BCF1FB5 /* Seasons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EE66FF6C0570FCF7B68F676 /* Seasons.swift */; };
+		0CC4E00EA6BC53957B79AF94 /* sandalwood-2-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 690389CEC5947976C6EB113E /* sandalwood-2-normal.png */; };
+		0CD1D769081FE04424FDA48E /* StageAlbum.swift in Sources */ = {isa = PBXBuildFile; fileRef = B58F793EDAF7056BE084F82A /* StageAlbum.swift */; };
+		0ED02C2C8B986889AD82FCFE /* mokugyo-hit.wav in Resources */ = {isa = PBXBuildFile; fileRef = EE286800475A41471923A902 /* mokugyo-hit.wav */; };
+		0EEF7FDF894752E6F98D28C3 /* turquoise-1-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = E72810931E49D299EF0F5F42 /* turquoise-1-normal.png */; };
+		111B91CFB4444FB3A2B89A9D /* olive-2-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = 40C3776480BB6B554A76E3E0 /* olive-2-relief.png */; };
+		1327B6E1D8B8A82E0BF1D14B /* StageScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE408C05FF5376BFE8AD805F /* StageScene.swift */; };
+		15CAF3AE53A0F0E85C2F7D29 /* bank-turquoise-mid.wav in Resources */ = {isa = PBXBuildFile; fileRef = B658BCA534FC2AD9A560B2AD /* bank-turquoise-mid.wav */; };
+		164204D79DC8413507AB43DA /* bodhi-1-late.png in Resources */ = {isa = PBXBuildFile; fileRef = D011370E69412519D23876DB /* bodhi-1-late.png */; };
+		16737A26021E94E35C23DE3F /* walnut-a.smsh in Resources */ = {isa = PBXBuildFile; fileRef = 0492259E785E3745EEB87F91 /* walnut-a.smsh */; };
+		1992F1AB3457149DA6F20D92 /* window-shade.png in Resources */ = {isa = PBXBuildFile; fileRef = CBC0C10ACE82845D548411D7 /* window-shade.png */; };
+		1AC1B3CB64CCD168AD42F67D /* agarwood-2-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = 19D88B513866B82D72B9519A /* agarwood-2-relief.png */; };
+		1E30F268F4D2132E5C458DA3 /* bodhi-3-late.png in Resources */ = {isa = PBXBuildFile; fileRef = BD62D03CF6523291BFB6C4AF /* bodhi-3-late.png */; };
+		21682133552E39DE9AFB78F5 /* amber-2-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = 74E20CB4201A9F47293FD60E /* amber-2-relief.png */; };
+		235C81219B6760300C80A275 /* bodhi-1-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D95615FAB5CB9259D440EF6 /* bodhi-1-normal.png */; };
+		239CB6F30695210F3623104A /* WalnutFeel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F5455C64D982EB7477EFF1E /* WalnutFeel.swift */; };
+		250463F259B8EF3AD3B311AE /* bank-agarwood-new.wav in Resources */ = {isa = PBXBuildFile; fileRef = C991183FE51FAEA3CC94F4EE /* bank-agarwood-new.wav */; };
+		253A9F6E7FDD30D2A00D881C /* fish-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = BD5C49D120AFA9D1FDF651F9 /* fish-normal.png */; };
+		2560FFF00F08B775D3CF11C5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2A64938CB9D2AD34D7FAE318 /* Assets.xcassets */; };
+		25CFF169EE2A955A05901AEB /* bank-olive-old.wav in Resources */ = {isa = PBXBuildFile; fileRef = 96C2A112236734820AA6EA27 /* bank-olive-old.wav */; };
+		26387183F89FD05606696ED7 /* walnut-b.smsh in Resources */ = {isa = PBXBuildFile; fileRef = 0FF9BBDC339AE2EA54030797 /* walnut-b.smsh */; };
+		275F629C8B9017D6F4AE7C96 /* StageFeel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11E8B83B822D32281CCA05D5 /* StageFeel.swift */; };
+		27E11882FFC0435D239C705A /* mallet.smsh in Resources */ = {isa = PBXBuildFile; fileRef = D3A0D9345A683FDDCEAA98CB /* mallet.smsh */; };
+		2E45373DFC76233A1F1AA178 /* bodhi-1-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = 5EE1D1B3DF7E9A5A12BA16CC /* bodhi-1-relief.png */; };
+		2F92E8477605FEED3C93708C /* bank-amber-old.wav in Resources */ = {isa = PBXBuildFile; fileRef = 704FB2E97D003CAFD170A44C /* bank-amber-old.wav */; };
+		308A931B017D15FCD75FA022 /* olive-1-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = B49BEE0D8D7A273EBD18829A /* olive-1-relief.png */; };
+		3287E9EBF1C7378C174EB5CD /* WatchMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10E753CEC900DC508DB232E5 /* WatchMessage.swift */; };
+		33F5C9BFF22DCBA40A7B7865 /* gourd-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 85D5809E60D603DB4B640536 /* gourd-normal.png */; };
+		34698B35DD805CCF67861916 /* walnut-b-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = 2C91642239C7D6608F1D9261 /* walnut-b-relief.png */; };
+		36EF730E8D6C6101339A68E4 /* walnut-zhen-old.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2A849943A2A6F314509E2025 /* walnut-zhen-old.wav */; };
+		38EB57640AE88A4B26101893 /* SaiboWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50C00F2B03E5412DC407BF20 /* SaiboWatchApp.swift */; };
+		3A33C32FAA863CE906C30AD1 /* LiveSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C223EF1345E74AAD5A61D4C /* LiveSession.swift */; };
+		3A6081E9BB8A57E7E1E73DBB /* walnut-b.mesh in Resources */ = {isa = PBXBuildFile; fileRef = E49C5BA7C80279A74D3C9B3E /* walnut-b.mesh */; };
+		3D15D001A975581FF0FBF0BC /* walnut-a-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = D8000A69A6B8C737BDEB7DE9 /* walnut-a-relief.png */; };
+		3DA4166CC6E473F576F6EAFF /* fish.smsh in Resources */ = {isa = PBXBuildFile; fileRef = 5AA6664964662A79024EDD0F /* fish.smsh */; };
+		3EBE7A56BCA0167CECDE46DD /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = D19C072B49E1CCD21C60A51B /* GameState.swift */; };
+		4139D6D0F7A19A431F33F569 /* olive-1-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 7FC138E501297177B3F876FC /* olive-1-normal.png */; };
+		466BD284056D8EDCDE6F7BF7 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 630D27CC0259F5F7080C316A /* PrivacyInfo.xcprivacy */; };
+		4718BBDF8B6EAFF7FCEFB020 /* amber-2-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 8752270FFDEAD43C1C245ADB /* amber-2-normal.png */; };
+		477B72D20909309C528A2328 /* window-shade.png in Resources */ = {isa = PBXBuildFile; fileRef = 7123BE8EA232411DAB772A03 /* window-shade.png */; };
+		483A006822EE5A8C2D35779D /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D3A7635876949A25CCB6FD4 /* GameView.swift */; };
+		49E752A12B54790B588C8414 /* bank-bodhi-mid.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2CEF1843E451BD2DAA4074C8 /* bank-bodhi-mid.wav */; };
+		4B33CEC7ADAF8108E339A775 /* StrandRig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 186D1DD5D43B62C64D254F33 /* StrandRig.swift */; };
+		4BE7B477A2E78F5BADB446A4 /* bank-gourd-old.wav in Resources */ = {isa = PBXBuildFile; fileRef = 183285980597C6CFE9BEF885 /* bank-gourd-old.wav */; };
+		4DF12C0E38B80FD6F913FFB7 /* bank-sandalwood-new.wav in Resources */ = {isa = PBXBuildFile; fileRef = 7976F3E63337708B0EC240A4 /* bank-sandalwood-new.wav */; };
+		505F97E94880ADF67E49F8E8 /* sandalwood-3-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = 5BE00013C4EF4AAA19583108 /* sandalwood-3-relief.png */; };
+		51DE7D714B25143D78D37968 /* agarwood-1-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = 3DFAAC049F6391F5A568360C /* agarwood-1-relief.png */; };
+		51E8200B7F1B7A01F4322F76 /* sandalwood-2-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = 8BAE714E5B255284B830F80D /* sandalwood-2-relief.png */; };
+		533A8A21B9EF7EA06FE866C3 /* bodhi-2-late.png in Resources */ = {isa = PBXBuildFile; fileRef = 764FE51118D3893D839F8F0C /* bodhi-2-late.png */; };
+		54AD42810D357A130DAEA26A /* fish-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = 07FC5D5E1ACBA0E855B11C6C /* fish-relief.png */; };
+		55423EBC732947FA8273C786 /* WatchMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10E753CEC900DC508DB232E5 /* WatchMessage.swift */; };
+		55EB25D0291BBF7714C3947E /* muyu-temple.wav in Resources */ = {isa = PBXBuildFile; fileRef = BC3EB90085268FDE8F2CB420 /* muyu-temple.wav */; };
+		56953C4941F79B7209E5DDA9 /* WalnutStage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 361F342A1B261E1B71373E8F /* WalnutStage.swift */; };
+		57C9B61F29C37A31DC2BE6DD /* walnut-yi-old.wav in Resources */ = {isa = PBXBuildFile; fileRef = 731D493C064B6F1C739B282A /* walnut-yi-old.wav */; };
+		59F64A4D62D4F6F633C3240E /* KeepsakeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38D2259B9BA95B454ECDC967 /* KeepsakeStore.swift */; };
+		5A706B7F35127C819B508617 /* cloth-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 1342F1F2868FC0C96B69D60A /* cloth-normal.png */; };
+		5A8D5F98202C98A50CC4521D /* walnut-yi-new.wav in Resources */ = {isa = PBXBuildFile; fileRef = 9E99426A2DC6A58DACCBCB98 /* walnut-yi-new.wav */; };
+		5C6502311A2E7536FE07B9B6 /* DeskView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 056BFE54548AB2E5E991A384 /* DeskView.swift */; };
+		5CCF4D165BD2EC1051B6EA8A /* gourd.smsh in Resources */ = {isa = PBXBuildFile; fileRef = 797DB309D0FFEE473C262F1D /* gourd.smsh */; };
+		5D5BEA1C21C71A7CBA41BB66 /* HandRigs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78972B31A3A7FD8DB492D47E /* HandRigs.swift */; };
+		5F0DA11A59CEF420182781A4 /* bank-agarwood-mid.wav in Resources */ = {isa = PBXBuildFile; fileRef = 31D95868BA26FC48D1567FCB /* bank-agarwood-mid.wav */; };
+		5F89FE0126B995DB4DF73635 /* bank-vajra-new.wav in Resources */ = {isa = PBXBuildFile; fileRef = 56FB14B40E927F0A6B5A2A92 /* bank-vajra-new.wav */; };
+		60DAFE9639278997B966CD78 /* SaiboWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = EF9E894D27B433E79FA5CC51 /* SaiboWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		61FE4C1C691DC73C90FEFCE7 /* sandalwood-1-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = 00F56912AFA874ED9C2B59B9 /* sandalwood-1-relief.png */; };
+		62C342BB5A52D8DE0D0CFE46 /* vajra-3-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = 4A51C559288BA1AD099FC821 /* vajra-3-relief.png */; };
+		673C7662CF014408D1351FB4 /* agarwood-1-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = E1BCE2FC4CF7B28DDF40CCFD /* agarwood-1-normal.png */; };
+		690DAB140EBEE4A66C25EBE6 /* WalnutModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D19AD0222C7C4906B37B653 /* WalnutModel.swift */; };
+		6917355A072915D23E408CC4 /* olive.smsh in Resources */ = {isa = PBXBuildFile; fileRef = 9DA12C8C75E607F22B30D4ED /* olive.smsh */; };
+		6A0169EEF227BE0765F542BC /* BeadMotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 491934DE52F5783ECF98F5A6 /* BeadMotion.swift */; };
+		6C4AB24B5CEC2CE439F397B5 /* bank-sandalwood-old.wav in Resources */ = {isa = PBXBuildFile; fileRef = DEB4D7AAA878A3105266CA36 /* bank-sandalwood-old.wav */; };
+		6CC3E59EFBEC14670EA0EE48 /* vajra-3-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 9057791111BA0A970CA52B87 /* vajra-3-normal.png */; };
+		6CD8913070891A11C000AAE0 /* agarwood-2-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = BABD9E190F5B0FEB497E1CAC /* agarwood-2-normal.png */; };
+		6DB03BE504D3D44F776412F0 /* contact.png in Resources */ = {isa = PBXBuildFile; fileRef = 06CAEA8BD8F8F47530DFEC34 /* contact.png */; };
+		6E9CD3659B58655A3069CAF5 /* vajra.smsh in Resources */ = {isa = PBXBuildFile; fileRef = CDDD5B078DAA945EF775AB34 /* vajra.smsh */; };
+		70821F53C56A0C35175FF7F0 /* vajra-2-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 851E072992149EA703E5770D /* vajra-2-normal.png */; };
+		712465AA6846FCB85021CBB2 /* bank-amber-mid.wav in Resources */ = {isa = PBXBuildFile; fileRef = 98172C5D6026B047F971EADE /* bank-amber-mid.wav */; };
+		752D5ABCC089C71251FB94F1 /* WatchReceipts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C26B4994446B66B9A628BBE /* WatchReceipts.swift */; };
+		798BEC7093B307ECB2A7E36E /* walnut-jia-mid.wav in Resources */ = {isa = PBXBuildFile; fileRef = C3409592710512AE9AF8953D /* walnut-jia-mid.wav */; };
+		7D9176FAA93AB703FF338354 /* bodhi-2-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = FE6F58BFB78DA90640BC12EF /* bodhi-2-relief.png */; };
+		8042913846A46AAFEE4CC9BA /* turquoise-2-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = BDF376EA31EFA21FA0F44781 /* turquoise-2-normal.png */; };
+		816B7AC04DCA186FBB98568E /* walnut-bing-new.wav in Resources */ = {isa = PBXBuildFile; fileRef = 33FB7EAF81111A8F75710DFE /* walnut-bing-new.wav */; };
+		84808CA3B6190A4C63EC321B /* PalmRig.swift in Sources */ = {isa = PBXBuildFile; fileRef = F26962ECB8CEE8998119B5C2 /* PalmRig.swift */; };
+		84A9595659D992D3A3CA4246 /* bodhi-3-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 18BC137130A8D57AFA63A012 /* bodhi-3-normal.png */; };
+		87FD2FFE2F4DB43A59835D65 /* turquoise-2-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = 972B197C28AED310B8EA4B1E /* turquoise-2-relief.png */; };
+		888AC9747B878119138843DA /* Soundscape.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98F7ECC4FBC23380F0BE8E4D /* Soundscape.swift */; };
+		8A92D07B26B5D6070BA7B223 /* walnut-a.mesh in Resources */ = {isa = PBXBuildFile; fileRef = BB01F26FA25568AF8B9B8625 /* walnut-a.mesh */; };
+		8B0C01A2828820846B8187CD /* bank-olive-new.wav in Resources */ = {isa = PBXBuildFile; fileRef = 5B3AD3A039A27EBF2D89F612 /* bank-olive-new.wav */; };
+		8B71815C050C99E1F63A9875 /* KeepsakeViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A8BE5AFA69DFE1A7E90BA00 /* KeepsakeViews.swift */; };
+		8C2E9B8BFC043F8B17BF4439 /* RitualViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F7425B7EB24108554280378 /* RitualViews.swift */; };
+		8E8EE7A5BC7A2CC663B102D3 /* walnut-a-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 527CE9C51F5D74BFD2F6D14C /* walnut-a-normal.png */; };
+		90AFD784D2D8F1AEF002FB4D /* StageHands.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3CAFEEEA07FF5E59DAF15C6 /* StageHands.swift */; };
+		9197E1540A192E4C01EEC750 /* bank-turquoise-new.wav in Resources */ = {isa = PBXBuildFile; fileRef = 3820D426CA06A04699B451CA /* bank-turquoise-new.wav */; };
+		92B68B227DE5FF3CCDE31EBB /* walnut-a-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = DEFC325E155A90B2174B8E1D /* walnut-a-relief.png */; };
+		93751BC25B91730B940B16DB /* walnut-yi-mid.wav in Resources */ = {isa = PBXBuildFile; fileRef = 21DB9B78152992F389E95D83 /* walnut-yi-mid.wav */; };
+		93F6347D06117168F3904961 /* ArchiveViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F3878EF3314E9134FF0D22F /* ArchiveViews.swift */; };
+		95E8F14B02FC373867BE355F /* walnut-jia-new.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6712ECA5B49AB7CC6B803E0C /* walnut-jia-new.wav */; };
+		97399D600B4A87C82A18A18A /* bodhi-2-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = C27299D09546188D5A4D38CF /* bodhi-2-normal.png */; };
+		97B0EDC4EB38239D7C7FFD2F /* gourd-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = B6284B618CA454F29BADEE7A /* gourd-relief.png */; };
+		982536CEF9CE6BC9258C3E22 /* ShareCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12608B3B90AC27EC11455AED /* ShareCard.swift */; };
+		982B985A80CB48D58D4739C2 /* bank-vajra-old.wav in Resources */ = {isa = PBXBuildFile; fileRef = CBC35C4F2EF442A90E5F5B87 /* bank-vajra-old.wav */; };
+		984698A579893AA3478FBEE0 /* recipes.json in Resources */ = {isa = PBXBuildFile; fileRef = BB1D1C444D1770186ED47B6A /* recipes.json */; };
+		9C37E08CE5C3573DBB32AE76 /* GameDrawing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7823EBD59890A7DE623302A7 /* GameDrawing.swift */; };
+		9E1347B897140FBE7417475E /* bank-bodhi-old.wav in Resources */ = {isa = PBXBuildFile; fileRef = E983638FB366D92A0B289287 /* bank-bodhi-old.wav */; };
+		A1D6BC25BC49CDE15B5AF796 /* window-light.png in Resources */ = {isa = PBXBuildFile; fileRef = EC24D5F8E3A1FAA19B146177 /* window-light.png */; };
+		A1F515A328803FED47FAC784 /* bank-bodhi-new.wav in Resources */ = {isa = PBXBuildFile; fileRef = F24DDB5B4D630DF17BC9DA09 /* bank-bodhi-new.wav */; };
+		A34E2F4175E4CF35361C5F42 /* bank-walnut-new.wav in Resources */ = {isa = PBXBuildFile; fileRef = A962694990C58157575F0B19 /* bank-walnut-new.wav */; };
+		A51FFABBCDF1E20AB6375875 /* WalnutScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE0B0FB1F705E9AC8BC17F6F /* WalnutScene.swift */; };
+		A53B8B91A7DD4A94D6AAEBDE /* StageSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99271E30E3DD248415B4C7B8 /* StageSurface.swift */; };
+		A761595A22C59C0A7846CF6F /* bank-olive-mid.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6DAECEFDBE7136449B703E12 /* bank-olive-mid.wav */; };
+		A78B11472A328491C827E108 /* contact.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D7BBC4A68DDEE66CA8F15C3 /* contact.png */; };
+		A84CE4F6634D053382018347 /* olive-2-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = BE41E6D1A0C8011F207C45A8 /* olive-2-normal.png */; };
+		AB0ABAFC87300E11EBCE884A /* bank-walnut-mid.wav in Resources */ = {isa = PBXBuildFile; fileRef = 94CF8C528F49305C4D205F08 /* bank-walnut-mid.wav */; };
+		AB466D69A02C639F255F6D72 /* SaiboWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3BFC8B4C6B4DA3614E4E764 /* SaiboWidgets.swift */; };
+		AC0405E83C693C1A655B98D9 /* WalnutLabApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E0A7578122A6FEE4C277129 /* WalnutLabApp.swift */; };
+		ACBE0D2381F13A766C3BDC1A /* WalnutPhysics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85757DA298ED8F9B3F4934A5 /* WalnutPhysics.swift */; };
+		ACDF41BAD4B4EF3CDEF598BD /* bank-vajra-mid.wav in Resources */ = {isa = PBXBuildFile; fileRef = BE8554CC1C3EB593EE4F7018 /* bank-vajra-mid.wav */; };
+		ADCD772B4C45B371854399AA /* agarwood-3-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = C4779C86544A26B768D03446 /* agarwood-3-relief.png */; };
+		AF1E6B20290A3246FAD08B95 /* GameControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980B04E5A53BF7E0D56BA134 /* GameControls.swift */; };
+		B0D8329BFA267B5B34D5901E /* bank-sandalwood-mid.wav in Resources */ = {isa = PBXBuildFile; fileRef = 26D296D5AA648D1DA8FE13C5 /* bank-sandalwood-mid.wav */; };
+		B20719BFD8D324ED974AF62A /* walnut-bing-mid.wav in Resources */ = {isa = PBXBuildFile; fileRef = D07B4E545939A3A2BBA750B1 /* walnut-bing-mid.wav */; };
+		B2635CF79EC50C584F7AE21F /* turquoise-3-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 3023CEB9CC998A565ED128B4 /* turquoise-3-normal.png */; };
+		B56C5A003F1087B565098479 /* turquoise-3-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = 40E6DAA174E563AADD4163C2 /* turquoise-3-relief.png */; };
+		B58083FB757A174C3BDEC55C /* amber-3-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = B2DDD3D55DFED700D333B9DF /* amber-3-normal.png */; };
+		B65E0A6DA413FBDC80061F63 /* amber-1-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = 1D0A3F79BA743836B53C2346 /* amber-1-relief.png */; };
+		B67404EC53F82ED6D12A5CB8 /* vajra-2-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = D2ED430C46B3F0267DB2EB39 /* vajra-2-relief.png */; };
+		B73A10FDF22C8E2DABE87622 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 10555B1AD69AEFE48A51CDBB /* PrivacyInfo.xcprivacy */; };
+		BA8F6286B5B9098685470221 /* walnut-b-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 536DF63EEB08E4B0E091A86C /* walnut-b-normal.png */; };
+		BCC6747545C68F7EC9F5C114 /* vajra-1-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = 918B442D362C4EFD3D910842 /* vajra-1-relief.png */; };
+		BCEC563C6B032D95F8D12939 /* agarwood-3-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = F3BB8D116B5A2A1EBD59A524 /* agarwood-3-normal.png */; };
+		BF35D4328E28B1A79B806316 /* olive-3-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 8A4326768DC1C2DBB858A598 /* olive-3-normal.png */; };
+		C17B1379ED5C735270AB53EF /* bodhi-3-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = D68D973BE526FB51D9640B9F /* bodhi-3-relief.png */; };
+		C1D5BDE0E437DDCC644BEEAD /* WatchSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0D4701410B0CA489FF8FF1A /* WatchSync.swift */; };
+		C30D98BA74B8ACF079F10F19 /* muyu-deep.wav in Resources */ = {isa = PBXBuildFile; fileRef = 0D574B6C4ED1045AA1BC0005 /* muyu-deep.wav */; };
+		C70B9915200D7091BF69E004 /* SaiboWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 875A8EC28B2D1D4ED2A9DF51 /* SaiboWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		C7B945FC32FFFAF26F64EF40 /* SharedSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4BEFE9B3647D9B023DC036C /* SharedSnapshot.swift */; };
+		C8DD6E0F1668A18D47C2F436 /* bank-walnut-old.wav in Resources */ = {isa = PBXBuildFile; fileRef = 32873DD507A054ECE118B8DE /* bank-walnut-old.wav */; };
+		C953AF8FC588063EE8336263 /* CollectionProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 472FADF7C7C28510EAFF0D84 /* CollectionProfile.swift */; };
+		C9CE33E6B53E91BE3804C87F /* amber-1-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 33453A23609398181739F476 /* amber-1-normal.png */; };
+		CA676499CFD3F32BBA5E37A2 /* sandalwood-3-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 48A09F5657FD73DDF131E845 /* sandalwood-3-normal.png */; };
+		CAB653B550AA300C36748DF8 /* StageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97CC2726FF8A3FE69B2B645E /* StageView.swift */; };
+		CC3A89CBA38CFAF5FAEC118B /* PanchuanActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 769A04893E4F2629016646BD /* PanchuanActivity.swift */; };
+		CCF1DB1EB259C77966D3D46E /* bank-agarwood-old.wav in Resources */ = {isa = PBXBuildFile; fileRef = 70943E35268B0F7BFEFF08AD /* bank-agarwood-old.wav */; };
+		CF5FA9CE72CAF27227F8374A /* bank-gourd-mid.wav in Resources */ = {isa = PBXBuildFile; fileRef = BDFC990C06D041066CD0D394 /* bank-gourd-mid.wav */; };
+		CF6084CF3606D815FAEADD66 /* PalmRig.swift in Sources */ = {isa = PBXBuildFile; fileRef = B41F99045578B7D2C449D2DE /* PalmRig.swift */; };
+		D0EE68EFF847FEC3B2513867 /* StageAssets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06262B818E6E1F3584DA895B /* StageAssets.swift */; };
+		D1F067D928A985AB934CA4F7 /* cloth-color.png in Resources */ = {isa = PBXBuildFile; fileRef = 20D964722EA8DF71A909F79A /* cloth-color.png */; };
+		D2B48156DEB3DA9AF1EEF3C1 /* Journal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 367B5877A35DC2725DDD42E1 /* Journal.swift */; };
+		D2DA6BDC9F4177273DE5CD57 /* PatinaSound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CB37D1CE88840FDED378F51 /* PatinaSound.swift */; };
+		D3269F16FDE05CBAA974FF21 /* StageStudio.swift in Sources */ = {isa = PBXBuildFile; fileRef = C502EB7A4E7A693560746460 /* StageStudio.swift */; };
+		D35CA0FB8C612D40856B812A /* vajra-1-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = EA855BD167C69A8EAA4BC690 /* vajra-1-normal.png */; };
+		D40F34B13EC6A6DEB383376A /* PanchuanActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 769A04893E4F2629016646BD /* PanchuanActivity.swift */; };
+		D64CE5214B05E1A8CF2276CD /* mallet-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 662D2E1893D18F3DF4156478 /* mallet-normal.png */; };
+		D77BB4A52EFF317631AFAB6E /* SharedSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4BEFE9B3647D9B023DC036C /* SharedSnapshot.swift */; };
+		D9A0EA40EFFB64DC96CE4C27 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3F4AF7B132FAB296DE2847AC /* Assets.xcassets */; };
+		DD1499929B5C50BE2ED6B367 /* PatinaRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE27D59FECCD17929A21A72D /* PatinaRules.swift */; };
+		DE70692DF16310DDB0FAF445 /* amber-3-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = 633177D92699C53AE4D10395 /* amber-3-relief.png */; };
+		E1A560D88624F8A416C81889 /* mallet-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = DD164346379590514D2F43AD /* mallet-relief.png */; };
+		E28A20F5DC20FA412FC2B823 /* Practice.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5134488C5142334CF7033CC /* Practice.swift */; };
+		E3DFA0D2C35418F9539D9EAF /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 2BA45AD422A2CEBDCF55B707 /* PrivacyInfo.xcprivacy */; };
+		E953EB838DEB8175851AA1CD /* window-light.png in Resources */ = {isa = PBXBuildFile; fileRef = FE5D253052DFD6A9CFE8B308 /* window-light.png */; };
+		EB68E67BA825B615EF5AD906 /* walnut-zhen-mid.wav in Resources */ = {isa = PBXBuildFile; fileRef = DE9B322DACA20E0B60C67CFE /* walnut-zhen-mid.wav */; };
+		EEC6EBA40E65C9B3DA4DEC9E /* walnut-jia-old.wav in Resources */ = {isa = PBXBuildFile; fileRef = 9DC56A6FC7A536ADDD4E3B84 /* walnut-jia-old.wav */; };
+		EEFCA8D9120FCBF92A54899A /* walnut-b-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = B1FB8B207B8C340507BE9C91 /* walnut-b-normal.png */; };
+		EFE41A68DB6B0F78DB116B5A /* bank-turquoise-old.wav in Resources */ = {isa = PBXBuildFile; fileRef = C0A235EA4306BA47F6E87653 /* bank-turquoise-old.wav */; };
+		F06B9DBAA21B7E9E37994402 /* walnut-a-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = BCDE7AF57163C3D3B5880D97 /* walnut-a-normal.png */; };
+		F395B7FA6088B60DC2C46C64 /* bank-gourd-new.wav in Resources */ = {isa = PBXBuildFile; fileRef = 717933B2D325DBB39931D047 /* bank-gourd-new.wav */; };
+		F3C9E8299438C7941AB7F278 /* cloth-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 12CFD75EE6DF41A003611A66 /* cloth-normal.png */; };
+		F445B3E104106782CFE71336 /* walnut-zhen-new.wav in Resources */ = {isa = PBXBuildFile; fileRef = 3F9E00E5D66F68F1640BB004 /* walnut-zhen-new.wav */; };
+		F5AF118E485332C07A6214B9 /* walnut-b-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = DC3A1020DA7C0DE6FA6ED824 /* walnut-b-relief.png */; };
+		F6AD536CF36FBBF1C50F67A1 /* bank-amber-new.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6CC9E37C72DF4FB5E6756015 /* bank-amber-new.wav */; };
+		F997B5EE70549263E04E3E11 /* cloth-color.png in Resources */ = {isa = PBXBuildFile; fileRef = 65B239A6D72A938AB222E0D8 /* cloth-color.png */; };
+		FC19D150C2416613464E52F1 /* CloudBackup.swift in Sources */ = {isa = PBXBuildFile; fileRef = C916FB9F9F6B64555A38773D /* CloudBackup.swift */; };
+		FD7DCF03BD8CD1427A7D4ADE /* turquoise-1-relief.png in Resources */ = {isa = PBXBuildFile; fileRef = DFC201CDE74970ED9385A273 /* turquoise-1-relief.png */; };
+		FE184824C7DD135CCCEFF31E /* sandalwood-1-normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 84024EAB1DC99286FE37C4BB /* sandalwood-1-normal.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3974F4D1DDEA197FB5532359 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A62C986555DEC68164406656 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 52AB078B750B982BF872DD4C;
+			remoteInfo = SaiboWidgets;
+		};
+		95F31CBF55947A27868AEFD6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A62C986555DEC68164406656 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B9B69A629501F31DB4D63979;
+			remoteInfo = SaiboWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		62F9EA5A478790802650D977 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				60DAFE9639278997B966CD78 /* SaiboWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8BB345593CBD4DB20E82A9BB /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				C70B9915200D7091BF69E004 /* SaiboWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		00F56912AFA874ED9C2B59B9 /* sandalwood-1-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "sandalwood-1-relief.png"; sourceTree = "<group>"; };
+		0492259E785E3745EEB87F91 /* walnut-a.smsh */ = {isa = PBXFileReference; path = "walnut-a.smsh"; sourceTree = "<group>"; };
+		056BFE54548AB2E5E991A384 /* DeskView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeskView.swift; sourceTree = "<group>"; };
+		06262B818E6E1F3584DA895B /* StageAssets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageAssets.swift; sourceTree = "<group>"; };
+		06CAEA8BD8F8F47530DFEC34 /* contact.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = contact.png; sourceTree = "<group>"; };
+		075F285E0F1585007AC7DE34 /* SaiboPanchuan.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SaiboPanchuan.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		07FC5D5E1ACBA0E855B11C6C /* fish-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "fish-relief.png"; sourceTree = "<group>"; };
+		088B7C0653DE6F6BED45CE3C /* mokugyo-hit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "mokugyo-hit.wav"; sourceTree = "<group>"; };
+		0D574B6C4ED1045AA1BC0005 /* muyu-deep.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "muyu-deep.wav"; sourceTree = "<group>"; };
+		0FF9BBDC339AE2EA54030797 /* walnut-b.smsh */ = {isa = PBXFileReference; path = "walnut-b.smsh"; sourceTree = "<group>"; };
+		10555B1AD69AEFE48A51CDBB /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		10E753CEC900DC508DB232E5 /* WatchMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchMessage.swift; sourceTree = "<group>"; };
+		11E8B83B822D32281CCA05D5 /* StageFeel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageFeel.swift; sourceTree = "<group>"; };
+		12608B3B90AC27EC11455AED /* ShareCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareCard.swift; sourceTree = "<group>"; };
+		12CFD75EE6DF41A003611A66 /* cloth-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "cloth-normal.png"; sourceTree = "<group>"; };
+		1342F1F2868FC0C96B69D60A /* cloth-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "cloth-normal.png"; sourceTree = "<group>"; };
+		183285980597C6CFE9BEF885 /* bank-gourd-old.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-gourd-old.wav"; sourceTree = "<group>"; };
+		186D1DD5D43B62C64D254F33 /* StrandRig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrandRig.swift; sourceTree = "<group>"; };
+		18BC137130A8D57AFA63A012 /* bodhi-3-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "bodhi-3-normal.png"; sourceTree = "<group>"; };
+		19D88B513866B82D72B9519A /* agarwood-2-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "agarwood-2-relief.png"; sourceTree = "<group>"; };
+		1CB37D1CE88840FDED378F51 /* PatinaSound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatinaSound.swift; sourceTree = "<group>"; };
+		1D0A3F79BA743836B53C2346 /* amber-1-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "amber-1-relief.png"; sourceTree = "<group>"; };
+		1D3A7635876949A25CCB6FD4 /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		1EE66FF6C0570FCF7B68F676 /* Seasons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Seasons.swift; sourceTree = "<group>"; };
+		20D964722EA8DF71A909F79A /* cloth-color.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "cloth-color.png"; sourceTree = "<group>"; };
+		21DB9B78152992F389E95D83 /* walnut-yi-mid.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "walnut-yi-mid.wav"; sourceTree = "<group>"; };
+		26D296D5AA648D1DA8FE13C5 /* bank-sandalwood-mid.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-sandalwood-mid.wav"; sourceTree = "<group>"; };
+		2A64938CB9D2AD34D7FAE318 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2A849943A2A6F314509E2025 /* walnut-zhen-old.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "walnut-zhen-old.wav"; sourceTree = "<group>"; };
+		2BA45AD422A2CEBDCF55B707 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		2C91642239C7D6608F1D9261 /* walnut-b-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "walnut-b-relief.png"; sourceTree = "<group>"; };
+		2CEF1843E451BD2DAA4074C8 /* bank-bodhi-mid.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-bodhi-mid.wav"; sourceTree = "<group>"; };
+		2E0A7578122A6FEE4C277129 /* WalnutLabApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalnutLabApp.swift; sourceTree = "<group>"; };
+		2EBFC5974D30B893B9247E4C /* SaiboPanchuanApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaiboPanchuanApp.swift; sourceTree = "<group>"; };
+		3023CEB9CC998A565ED128B4 /* turquoise-3-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "turquoise-3-normal.png"; sourceTree = "<group>"; };
+		31D95868BA26FC48D1567FCB /* bank-agarwood-mid.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-agarwood-mid.wav"; sourceTree = "<group>"; };
+		32873DD507A054ECE118B8DE /* bank-walnut-old.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-walnut-old.wav"; sourceTree = "<group>"; };
+		33453A23609398181739F476 /* amber-1-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "amber-1-normal.png"; sourceTree = "<group>"; };
+		33FB7EAF81111A8F75710DFE /* walnut-bing-new.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "walnut-bing-new.wav"; sourceTree = "<group>"; };
+		361F342A1B261E1B71373E8F /* WalnutStage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalnutStage.swift; sourceTree = "<group>"; };
+		367B5877A35DC2725DDD42E1 /* Journal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Journal.swift; sourceTree = "<group>"; };
+		3820D426CA06A04699B451CA /* bank-turquoise-new.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-turquoise-new.wav"; sourceTree = "<group>"; };
+		38D2259B9BA95B454ECDC967 /* KeepsakeStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeepsakeStore.swift; sourceTree = "<group>"; };
+		3DFAAC049F6391F5A568360C /* agarwood-1-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "agarwood-1-relief.png"; sourceTree = "<group>"; };
+		3F4AF7B132FAB296DE2847AC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3F9E00E5D66F68F1640BB004 /* walnut-zhen-new.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "walnut-zhen-new.wav"; sourceTree = "<group>"; };
+		40C3776480BB6B554A76E3E0 /* olive-2-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "olive-2-relief.png"; sourceTree = "<group>"; };
+		40E6DAA174E563AADD4163C2 /* turquoise-3-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "turquoise-3-relief.png"; sourceTree = "<group>"; };
+		472FADF7C7C28510EAFF0D84 /* CollectionProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionProfile.swift; sourceTree = "<group>"; };
+		48A09F5657FD73DDF131E845 /* sandalwood-3-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "sandalwood-3-normal.png"; sourceTree = "<group>"; };
+		491934DE52F5783ECF98F5A6 /* BeadMotion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeadMotion.swift; sourceTree = "<group>"; };
+		4A51C559288BA1AD099FC821 /* vajra-3-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "vajra-3-relief.png"; sourceTree = "<group>"; };
+		4F7425B7EB24108554280378 /* RitualViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RitualViews.swift; sourceTree = "<group>"; };
+		50C00F2B03E5412DC407BF20 /* SaiboWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaiboWatchApp.swift; sourceTree = "<group>"; };
+		527CE9C51F5D74BFD2F6D14C /* walnut-a-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "walnut-a-normal.png"; sourceTree = "<group>"; };
+		536DF63EEB08E4B0E091A86C /* walnut-b-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "walnut-b-normal.png"; sourceTree = "<group>"; };
+		56FB14B40E927F0A6B5A2A92 /* bank-vajra-new.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-vajra-new.wav"; sourceTree = "<group>"; };
+		5A8BE5AFA69DFE1A7E90BA00 /* KeepsakeViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeepsakeViews.swift; sourceTree = "<group>"; };
+		5AA6664964662A79024EDD0F /* fish.smsh */ = {isa = PBXFileReference; path = fish.smsh; sourceTree = "<group>"; };
+		5B3AD3A039A27EBF2D89F612 /* bank-olive-new.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-olive-new.wav"; sourceTree = "<group>"; };
+		5BE00013C4EF4AAA19583108 /* sandalwood-3-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "sandalwood-3-relief.png"; sourceTree = "<group>"; };
+		5EE1D1B3DF7E9A5A12BA16CC /* bodhi-1-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "bodhi-1-relief.png"; sourceTree = "<group>"; };
+		630D27CC0259F5F7080C316A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		633177D92699C53AE4D10395 /* amber-3-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "amber-3-relief.png"; sourceTree = "<group>"; };
+		65B239A6D72A938AB222E0D8 /* cloth-color.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "cloth-color.png"; sourceTree = "<group>"; };
+		662D2E1893D18F3DF4156478 /* mallet-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "mallet-normal.png"; sourceTree = "<group>"; };
+		6712ECA5B49AB7CC6B803E0C /* walnut-jia-new.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "walnut-jia-new.wav"; sourceTree = "<group>"; };
+		690389CEC5947976C6EB113E /* sandalwood-2-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "sandalwood-2-normal.png"; sourceTree = "<group>"; };
+		6CC9E37C72DF4FB5E6756015 /* bank-amber-new.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-amber-new.wav"; sourceTree = "<group>"; };
+		6DAECEFDBE7136449B703E12 /* bank-olive-mid.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-olive-mid.wav"; sourceTree = "<group>"; };
+		704FB2E97D003CAFD170A44C /* bank-amber-old.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-amber-old.wav"; sourceTree = "<group>"; };
+		70943E35268B0F7BFEFF08AD /* bank-agarwood-old.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-agarwood-old.wav"; sourceTree = "<group>"; };
+		7123BE8EA232411DAB772A03 /* window-shade.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "window-shade.png"; sourceTree = "<group>"; };
+		717933B2D325DBB39931D047 /* bank-gourd-new.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-gourd-new.wav"; sourceTree = "<group>"; };
+		731D493C064B6F1C739B282A /* walnut-yi-old.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "walnut-yi-old.wav"; sourceTree = "<group>"; };
+		74E20CB4201A9F47293FD60E /* amber-2-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "amber-2-relief.png"; sourceTree = "<group>"; };
+		764FE51118D3893D839F8F0C /* bodhi-2-late.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "bodhi-2-late.png"; sourceTree = "<group>"; };
+		769A04893E4F2629016646BD /* PanchuanActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanchuanActivity.swift; sourceTree = "<group>"; };
+		7823EBD59890A7DE623302A7 /* GameDrawing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameDrawing.swift; sourceTree = "<group>"; };
+		78972B31A3A7FD8DB492D47E /* HandRigs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandRigs.swift; sourceTree = "<group>"; };
+		7976F3E63337708B0EC240A4 /* bank-sandalwood-new.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-sandalwood-new.wav"; sourceTree = "<group>"; };
+		797DB309D0FFEE473C262F1D /* gourd.smsh */ = {isa = PBXFileReference; path = gourd.smsh; sourceTree = "<group>"; };
+		7C223EF1345E74AAD5A61D4C /* LiveSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveSession.swift; sourceTree = "<group>"; };
+		7D19AD0222C7C4906B37B653 /* WalnutModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalnutModel.swift; sourceTree = "<group>"; };
+		7F3878EF3314E9134FF0D22F /* ArchiveViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchiveViews.swift; sourceTree = "<group>"; };
+		7FC138E501297177B3F876FC /* olive-1-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "olive-1-normal.png"; sourceTree = "<group>"; };
+		8290752C24516BB557604BE5 /* bead.smsh */ = {isa = PBXFileReference; path = bead.smsh; sourceTree = "<group>"; };
+		84024EAB1DC99286FE37C4BB /* sandalwood-1-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "sandalwood-1-normal.png"; sourceTree = "<group>"; };
+		851E072992149EA703E5770D /* vajra-2-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "vajra-2-normal.png"; sourceTree = "<group>"; };
+		85757DA298ED8F9B3F4934A5 /* WalnutPhysics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalnutPhysics.swift; sourceTree = "<group>"; };
+		85D5809E60D603DB4B640536 /* gourd-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "gourd-normal.png"; sourceTree = "<group>"; };
+		8752270FFDEAD43C1C245ADB /* amber-2-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "amber-2-normal.png"; sourceTree = "<group>"; };
+		875A8EC28B2D1D4ED2A9DF51 /* SaiboWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SaiboWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A4326768DC1C2DBB858A598 /* olive-3-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "olive-3-normal.png"; sourceTree = "<group>"; };
+		8AEC5F2A1278A3971E0C03BF /* WalnutLab.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = WalnutLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8BAE714E5B255284B830F80D /* sandalwood-2-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "sandalwood-2-relief.png"; sourceTree = "<group>"; };
+		8C26B4994446B66B9A628BBE /* WatchReceipts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchReceipts.swift; sourceTree = "<group>"; };
+		8D7BBC4A68DDEE66CA8F15C3 /* contact.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = contact.png; sourceTree = "<group>"; };
+		8D95615FAB5CB9259D440EF6 /* bodhi-1-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "bodhi-1-normal.png"; sourceTree = "<group>"; };
+		8F5455C64D982EB7477EFF1E /* WalnutFeel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalnutFeel.swift; sourceTree = "<group>"; };
+		9057791111BA0A970CA52B87 /* vajra-3-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "vajra-3-normal.png"; sourceTree = "<group>"; };
+		918B442D362C4EFD3D910842 /* vajra-1-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "vajra-1-relief.png"; sourceTree = "<group>"; };
+		94CF8C528F49305C4D205F08 /* bank-walnut-mid.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-walnut-mid.wav"; sourceTree = "<group>"; };
+		96C2A112236734820AA6EA27 /* bank-olive-old.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-olive-old.wav"; sourceTree = "<group>"; };
+		972B197C28AED310B8EA4B1E /* turquoise-2-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "turquoise-2-relief.png"; sourceTree = "<group>"; };
+		97CC2726FF8A3FE69B2B645E /* StageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageView.swift; sourceTree = "<group>"; };
+		980B04E5A53BF7E0D56BA134 /* GameControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameControls.swift; sourceTree = "<group>"; };
+		98172C5D6026B047F971EADE /* bank-amber-mid.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-amber-mid.wav"; sourceTree = "<group>"; };
+		98F7ECC4FBC23380F0BE8E4D /* Soundscape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Soundscape.swift; sourceTree = "<group>"; };
+		99271E30E3DD248415B4C7B8 /* StageSurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageSurface.swift; sourceTree = "<group>"; };
+		9DA12C8C75E607F22B30D4ED /* olive.smsh */ = {isa = PBXFileReference; path = olive.smsh; sourceTree = "<group>"; };
+		9DC56A6FC7A536ADDD4E3B84 /* walnut-jia-old.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "walnut-jia-old.wav"; sourceTree = "<group>"; };
+		9E99426A2DC6A58DACCBCB98 /* walnut-yi-new.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "walnut-yi-new.wav"; sourceTree = "<group>"; };
+		A06B5CF16C63BC3591811766 /* olive-3-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "olive-3-relief.png"; sourceTree = "<group>"; };
+		A0E4C3A5E4285E8717BA0D4E /* walnut-bing-old.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "walnut-bing-old.wav"; sourceTree = "<group>"; };
+		A962694990C58157575F0B19 /* bank-walnut-new.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-walnut-new.wav"; sourceTree = "<group>"; };
+		B1FB8B207B8C340507BE9C91 /* walnut-b-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "walnut-b-normal.png"; sourceTree = "<group>"; };
+		B2DDD3D55DFED700D333B9DF /* amber-3-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "amber-3-normal.png"; sourceTree = "<group>"; };
+		B41F99045578B7D2C449D2DE /* PalmRig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PalmRig.swift; sourceTree = "<group>"; };
+		B49BEE0D8D7A273EBD18829A /* olive-1-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "olive-1-relief.png"; sourceTree = "<group>"; };
+		B4BEFE9B3647D9B023DC036C /* SharedSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedSnapshot.swift; sourceTree = "<group>"; };
+		B58F793EDAF7056BE084F82A /* StageAlbum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageAlbum.swift; sourceTree = "<group>"; };
+		B6284B618CA454F29BADEE7A /* gourd-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "gourd-relief.png"; sourceTree = "<group>"; };
+		B658BCA534FC2AD9A560B2AD /* bank-turquoise-mid.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-turquoise-mid.wav"; sourceTree = "<group>"; };
+		BABD9E190F5B0FEB497E1CAC /* agarwood-2-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "agarwood-2-normal.png"; sourceTree = "<group>"; };
+		BB01F26FA25568AF8B9B8625 /* walnut-a.mesh */ = {isa = PBXFileReference; path = "walnut-a.mesh"; sourceTree = "<group>"; };
+		BB1D1C444D1770186ED47B6A /* recipes.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = recipes.json; sourceTree = "<group>"; };
+		BC3EB90085268FDE8F2CB420 /* muyu-temple.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "muyu-temple.wav"; sourceTree = "<group>"; };
+		BCDE7AF57163C3D3B5880D97 /* walnut-a-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "walnut-a-normal.png"; sourceTree = "<group>"; };
+		BD5C49D120AFA9D1FDF651F9 /* fish-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "fish-normal.png"; sourceTree = "<group>"; };
+		BD62D03CF6523291BFB6C4AF /* bodhi-3-late.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "bodhi-3-late.png"; sourceTree = "<group>"; };
+		BDF376EA31EFA21FA0F44781 /* turquoise-2-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "turquoise-2-normal.png"; sourceTree = "<group>"; };
+		BDFC990C06D041066CD0D394 /* bank-gourd-mid.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-gourd-mid.wav"; sourceTree = "<group>"; };
+		BE41E6D1A0C8011F207C45A8 /* olive-2-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "olive-2-normal.png"; sourceTree = "<group>"; };
+		BE8554CC1C3EB593EE4F7018 /* bank-vajra-mid.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-vajra-mid.wav"; sourceTree = "<group>"; };
+		C0A235EA4306BA47F6E87653 /* bank-turquoise-old.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-turquoise-old.wav"; sourceTree = "<group>"; };
+		C0D4701410B0CA489FF8FF1A /* WatchSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSync.swift; sourceTree = "<group>"; };
+		C27299D09546188D5A4D38CF /* bodhi-2-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "bodhi-2-normal.png"; sourceTree = "<group>"; };
+		C3409592710512AE9AF8953D /* walnut-jia-mid.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "walnut-jia-mid.wav"; sourceTree = "<group>"; };
+		C4779C86544A26B768D03446 /* agarwood-3-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "agarwood-3-relief.png"; sourceTree = "<group>"; };
+		C502EB7A4E7A693560746460 /* StageStudio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageStudio.swift; sourceTree = "<group>"; };
+		C5134488C5142334CF7033CC /* Practice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Practice.swift; sourceTree = "<group>"; };
+		C916FB9F9F6B64555A38773D /* CloudBackup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudBackup.swift; sourceTree = "<group>"; };
+		C991183FE51FAEA3CC94F4EE /* bank-agarwood-new.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-agarwood-new.wav"; sourceTree = "<group>"; };
+		CBC0C10ACE82845D548411D7 /* window-shade.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "window-shade.png"; sourceTree = "<group>"; };
+		CBC35C4F2EF442A90E5F5B87 /* bank-vajra-old.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-vajra-old.wav"; sourceTree = "<group>"; };
+		CDDD5B078DAA945EF775AB34 /* vajra.smsh */ = {isa = PBXFileReference; path = vajra.smsh; sourceTree = "<group>"; };
+		CE0B0FB1F705E9AC8BC17F6F /* WalnutScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalnutScene.swift; sourceTree = "<group>"; };
+		D011370E69412519D23876DB /* bodhi-1-late.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "bodhi-1-late.png"; sourceTree = "<group>"; };
+		D07B4E545939A3A2BBA750B1 /* walnut-bing-mid.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "walnut-bing-mid.wav"; sourceTree = "<group>"; };
+		D19C072B49E1CCD21C60A51B /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameState.swift; sourceTree = "<group>"; };
+		D2681F7F1FFC5552F754DD5D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D2ED430C46B3F0267DB2EB39 /* vajra-2-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "vajra-2-relief.png"; sourceTree = "<group>"; };
+		D3A0D9345A683FDDCEAA98CB /* mallet.smsh */ = {isa = PBXFileReference; path = mallet.smsh; sourceTree = "<group>"; };
+		D68D973BE526FB51D9640B9F /* bodhi-3-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "bodhi-3-relief.png"; sourceTree = "<group>"; };
+		D8000A69A6B8C737BDEB7DE9 /* walnut-a-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "walnut-a-relief.png"; sourceTree = "<group>"; };
+		DC3A1020DA7C0DE6FA6ED824 /* walnut-b-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "walnut-b-relief.png"; sourceTree = "<group>"; };
+		DD164346379590514D2F43AD /* mallet-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "mallet-relief.png"; sourceTree = "<group>"; };
+		DE27D59FECCD17929A21A72D /* PatinaRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatinaRules.swift; sourceTree = "<group>"; };
+		DE9B322DACA20E0B60C67CFE /* walnut-zhen-mid.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "walnut-zhen-mid.wav"; sourceTree = "<group>"; };
+		DEB4D7AAA878A3105266CA36 /* bank-sandalwood-old.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-sandalwood-old.wav"; sourceTree = "<group>"; };
+		DEFC325E155A90B2174B8E1D /* walnut-a-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "walnut-a-relief.png"; sourceTree = "<group>"; };
+		DFC201CDE74970ED9385A273 /* turquoise-1-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "turquoise-1-relief.png"; sourceTree = "<group>"; };
+		E1BCE2FC4CF7B28DDF40CCFD /* agarwood-1-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "agarwood-1-normal.png"; sourceTree = "<group>"; };
+		E3BFC8B4C6B4DA3614E4E764 /* SaiboWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaiboWidgets.swift; sourceTree = "<group>"; };
+		E49C5BA7C80279A74D3C9B3E /* walnut-b.mesh */ = {isa = PBXFileReference; path = "walnut-b.mesh"; sourceTree = "<group>"; };
+		E72810931E49D299EF0F5F42 /* turquoise-1-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "turquoise-1-normal.png"; sourceTree = "<group>"; };
+		E983638FB366D92A0B289287 /* bank-bodhi-old.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-bodhi-old.wav"; sourceTree = "<group>"; };
+		EA855BD167C69A8EAA4BC690 /* vajra-1-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "vajra-1-normal.png"; sourceTree = "<group>"; };
+		EC24D5F8E3A1FAA19B146177 /* window-light.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "window-light.png"; sourceTree = "<group>"; };
+		EE286800475A41471923A902 /* mokugyo-hit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "mokugyo-hit.wav"; sourceTree = "<group>"; };
+		EF9E894D27B433E79FA5CC51 /* SaiboWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = SaiboWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F24DDB5B4D630DF17BC9DA09 /* bank-bodhi-new.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "bank-bodhi-new.wav"; sourceTree = "<group>"; };
+		F26962ECB8CEE8998119B5C2 /* PalmRig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PalmRig.swift; sourceTree = "<group>"; };
+		F3BB8D116B5A2A1EBD59A524 /* agarwood-3-normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "agarwood-3-normal.png"; sourceTree = "<group>"; };
+		F3CAFEEEA07FF5E59DAF15C6 /* StageHands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageHands.swift; sourceTree = "<group>"; };
+		FE408C05FF5376BFE8AD805F /* StageScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageScene.swift; sourceTree = "<group>"; };
+		FE5D253052DFD6A9CFE8B308 /* window-light.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "window-light.png"; sourceTree = "<group>"; };
+		FE6F58BFB78DA90640BC12EF /* bodhi-2-relief.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "bodhi-2-relief.png"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		06FAB2981D611AC702CA85BE /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				769A04893E4F2629016646BD /* PanchuanActivity.swift */,
+				B4BEFE9B3647D9B023DC036C /* SharedSnapshot.swift */,
+				10E753CEC900DC508DB232E5 /* WatchMessage.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		4A41F4FD38F24690D30E1B81 /* Assets */ = {
+			isa = PBXGroup;
+			children = (
+				E1BCE2FC4CF7B28DDF40CCFD /* agarwood-1-normal.png */,
+				3DFAAC049F6391F5A568360C /* agarwood-1-relief.png */,
+				BABD9E190F5B0FEB497E1CAC /* agarwood-2-normal.png */,
+				19D88B513866B82D72B9519A /* agarwood-2-relief.png */,
+				F3BB8D116B5A2A1EBD59A524 /* agarwood-3-normal.png */,
+				C4779C86544A26B768D03446 /* agarwood-3-relief.png */,
+				33453A23609398181739F476 /* amber-1-normal.png */,
+				1D0A3F79BA743836B53C2346 /* amber-1-relief.png */,
+				8752270FFDEAD43C1C245ADB /* amber-2-normal.png */,
+				74E20CB4201A9F47293FD60E /* amber-2-relief.png */,
+				B2DDD3D55DFED700D333B9DF /* amber-3-normal.png */,
+				633177D92699C53AE4D10395 /* amber-3-relief.png */,
+				31D95868BA26FC48D1567FCB /* bank-agarwood-mid.wav */,
+				C991183FE51FAEA3CC94F4EE /* bank-agarwood-new.wav */,
+				70943E35268B0F7BFEFF08AD /* bank-agarwood-old.wav */,
+				98172C5D6026B047F971EADE /* bank-amber-mid.wav */,
+				6CC9E37C72DF4FB5E6756015 /* bank-amber-new.wav */,
+				704FB2E97D003CAFD170A44C /* bank-amber-old.wav */,
+				2CEF1843E451BD2DAA4074C8 /* bank-bodhi-mid.wav */,
+				F24DDB5B4D630DF17BC9DA09 /* bank-bodhi-new.wav */,
+				E983638FB366D92A0B289287 /* bank-bodhi-old.wav */,
+				BDFC990C06D041066CD0D394 /* bank-gourd-mid.wav */,
+				717933B2D325DBB39931D047 /* bank-gourd-new.wav */,
+				183285980597C6CFE9BEF885 /* bank-gourd-old.wav */,
+				6DAECEFDBE7136449B703E12 /* bank-olive-mid.wav */,
+				5B3AD3A039A27EBF2D89F612 /* bank-olive-new.wav */,
+				96C2A112236734820AA6EA27 /* bank-olive-old.wav */,
+				26D296D5AA648D1DA8FE13C5 /* bank-sandalwood-mid.wav */,
+				7976F3E63337708B0EC240A4 /* bank-sandalwood-new.wav */,
+				DEB4D7AAA878A3105266CA36 /* bank-sandalwood-old.wav */,
+				B658BCA534FC2AD9A560B2AD /* bank-turquoise-mid.wav */,
+				3820D426CA06A04699B451CA /* bank-turquoise-new.wav */,
+				C0A235EA4306BA47F6E87653 /* bank-turquoise-old.wav */,
+				BE8554CC1C3EB593EE4F7018 /* bank-vajra-mid.wav */,
+				56FB14B40E927F0A6B5A2A92 /* bank-vajra-new.wav */,
+				CBC35C4F2EF442A90E5F5B87 /* bank-vajra-old.wav */,
+				94CF8C528F49305C4D205F08 /* bank-walnut-mid.wav */,
+				A962694990C58157575F0B19 /* bank-walnut-new.wav */,
+				32873DD507A054ECE118B8DE /* bank-walnut-old.wav */,
+				8290752C24516BB557604BE5 /* bead.smsh */,
+				D011370E69412519D23876DB /* bodhi-1-late.png */,
+				8D95615FAB5CB9259D440EF6 /* bodhi-1-normal.png */,
+				5EE1D1B3DF7E9A5A12BA16CC /* bodhi-1-relief.png */,
+				764FE51118D3893D839F8F0C /* bodhi-2-late.png */,
+				C27299D09546188D5A4D38CF /* bodhi-2-normal.png */,
+				FE6F58BFB78DA90640BC12EF /* bodhi-2-relief.png */,
+				BD62D03CF6523291BFB6C4AF /* bodhi-3-late.png */,
+				18BC137130A8D57AFA63A012 /* bodhi-3-normal.png */,
+				D68D973BE526FB51D9640B9F /* bodhi-3-relief.png */,
+				20D964722EA8DF71A909F79A /* cloth-color.png */,
+				12CFD75EE6DF41A003611A66 /* cloth-normal.png */,
+				06CAEA8BD8F8F47530DFEC34 /* contact.png */,
+				BD5C49D120AFA9D1FDF651F9 /* fish-normal.png */,
+				07FC5D5E1ACBA0E855B11C6C /* fish-relief.png */,
+				5AA6664964662A79024EDD0F /* fish.smsh */,
+				85D5809E60D603DB4B640536 /* gourd-normal.png */,
+				B6284B618CA454F29BADEE7A /* gourd-relief.png */,
+				797DB309D0FFEE473C262F1D /* gourd.smsh */,
+				662D2E1893D18F3DF4156478 /* mallet-normal.png */,
+				DD164346379590514D2F43AD /* mallet-relief.png */,
+				D3A0D9345A683FDDCEAA98CB /* mallet.smsh */,
+				7FC138E501297177B3F876FC /* olive-1-normal.png */,
+				B49BEE0D8D7A273EBD18829A /* olive-1-relief.png */,
+				BE41E6D1A0C8011F207C45A8 /* olive-2-normal.png */,
+				40C3776480BB6B554A76E3E0 /* olive-2-relief.png */,
+				8A4326768DC1C2DBB858A598 /* olive-3-normal.png */,
+				A06B5CF16C63BC3591811766 /* olive-3-relief.png */,
+				9DA12C8C75E607F22B30D4ED /* olive.smsh */,
+				BB1D1C444D1770186ED47B6A /* recipes.json */,
+				84024EAB1DC99286FE37C4BB /* sandalwood-1-normal.png */,
+				00F56912AFA874ED9C2B59B9 /* sandalwood-1-relief.png */,
+				690389CEC5947976C6EB113E /* sandalwood-2-normal.png */,
+				8BAE714E5B255284B830F80D /* sandalwood-2-relief.png */,
+				48A09F5657FD73DDF131E845 /* sandalwood-3-normal.png */,
+				5BE00013C4EF4AAA19583108 /* sandalwood-3-relief.png */,
+				E72810931E49D299EF0F5F42 /* turquoise-1-normal.png */,
+				DFC201CDE74970ED9385A273 /* turquoise-1-relief.png */,
+				BDF376EA31EFA21FA0F44781 /* turquoise-2-normal.png */,
+				972B197C28AED310B8EA4B1E /* turquoise-2-relief.png */,
+				3023CEB9CC998A565ED128B4 /* turquoise-3-normal.png */,
+				40E6DAA174E563AADD4163C2 /* turquoise-3-relief.png */,
+				EA855BD167C69A8EAA4BC690 /* vajra-1-normal.png */,
+				918B442D362C4EFD3D910842 /* vajra-1-relief.png */,
+				851E072992149EA703E5770D /* vajra-2-normal.png */,
+				D2ED430C46B3F0267DB2EB39 /* vajra-2-relief.png */,
+				9057791111BA0A970CA52B87 /* vajra-3-normal.png */,
+				4A51C559288BA1AD099FC821 /* vajra-3-relief.png */,
+				CDDD5B078DAA945EF775AB34 /* vajra.smsh */,
+				527CE9C51F5D74BFD2F6D14C /* walnut-a-normal.png */,
+				DEFC325E155A90B2174B8E1D /* walnut-a-relief.png */,
+				0492259E785E3745EEB87F91 /* walnut-a.smsh */,
+				536DF63EEB08E4B0E091A86C /* walnut-b-normal.png */,
+				2C91642239C7D6608F1D9261 /* walnut-b-relief.png */,
+				0FF9BBDC339AE2EA54030797 /* walnut-b.smsh */,
+				EC24D5F8E3A1FAA19B146177 /* window-light.png */,
+				7123BE8EA232411DAB772A03 /* window-shade.png */,
+			);
+			path = Assets;
+			sourceTree = "<group>";
+		};
+		4C68167E2A4BF83678476D38 /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				10555B1AD69AEFE48A51CDBB /* PrivacyInfo.xcprivacy */,
+				E3BFC8B4C6B4DA3614E4E764 /* SaiboWidgets.swift */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		721431EA939134184B044667 = {
+			isa = PBXGroup;
+			children = (
+				BF70EF75E135B2DE683F7CED /* Resources */,
+				06FAB2981D611AC702CA85BE /* Shared */,
+				FFBE2421B51463924A8ED237 /* Sources */,
+				BA40B3810A449275B2CE765C /* Stage3D */,
+				F93D25A91D0783FE4707FC61 /* Walnut3D */,
+				FF4348460B8325BD79453E37 /* WalnutLab */,
+				C974253F5857E29FCA061F41 /* Watch */,
+				4C68167E2A4BF83678476D38 /* Widgets */,
+				C92667D0B822BEBBD6B45480 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B4401EE93039B04D3A4F49DC /* Assets */ = {
+			isa = PBXGroup;
+			children = (
+				65B239A6D72A938AB222E0D8 /* cloth-color.png */,
+				1342F1F2868FC0C96B69D60A /* cloth-normal.png */,
+				8D7BBC4A68DDEE66CA8F15C3 /* contact.png */,
+				BCDE7AF57163C3D3B5880D97 /* walnut-a-normal.png */,
+				D8000A69A6B8C737BDEB7DE9 /* walnut-a-relief.png */,
+				BB01F26FA25568AF8B9B8625 /* walnut-a.mesh */,
+				B1FB8B207B8C340507BE9C91 /* walnut-b-normal.png */,
+				DC3A1020DA7C0DE6FA6ED824 /* walnut-b-relief.png */,
+				E49C5BA7C80279A74D3C9B3E /* walnut-b.mesh */,
+				D07B4E545939A3A2BBA750B1 /* walnut-bing-mid.wav */,
+				33FB7EAF81111A8F75710DFE /* walnut-bing-new.wav */,
+				A0E4C3A5E4285E8717BA0D4E /* walnut-bing-old.wav */,
+				C3409592710512AE9AF8953D /* walnut-jia-mid.wav */,
+				6712ECA5B49AB7CC6B803E0C /* walnut-jia-new.wav */,
+				9DC56A6FC7A536ADDD4E3B84 /* walnut-jia-old.wav */,
+				21DB9B78152992F389E95D83 /* walnut-yi-mid.wav */,
+				9E99426A2DC6A58DACCBCB98 /* walnut-yi-new.wav */,
+				731D493C064B6F1C739B282A /* walnut-yi-old.wav */,
+				DE9B322DACA20E0B60C67CFE /* walnut-zhen-mid.wav */,
+				3F9E00E5D66F68F1640BB004 /* walnut-zhen-new.wav */,
+				2A849943A2A6F314509E2025 /* walnut-zhen-old.wav */,
+				FE5D253052DFD6A9CFE8B308 /* window-light.png */,
+				CBC0C10ACE82845D548411D7 /* window-shade.png */,
+			);
+			path = Assets;
+			sourceTree = "<group>";
+		};
+		BA40B3810A449275B2CE765C /* Stage3D */ = {
+			isa = PBXGroup;
+			children = (
+				78972B31A3A7FD8DB492D47E /* HandRigs.swift */,
+				B41F99045578B7D2C449D2DE /* PalmRig.swift */,
+				B58F793EDAF7056BE084F82A /* StageAlbum.swift */,
+				06262B818E6E1F3584DA895B /* StageAssets.swift */,
+				11E8B83B822D32281CCA05D5 /* StageFeel.swift */,
+				F3CAFEEEA07FF5E59DAF15C6 /* StageHands.swift */,
+				FE408C05FF5376BFE8AD805F /* StageScene.swift */,
+				C502EB7A4E7A693560746460 /* StageStudio.swift */,
+				99271E30E3DD248415B4C7B8 /* StageSurface.swift */,
+				97CC2726FF8A3FE69B2B645E /* StageView.swift */,
+				186D1DD5D43B62C64D254F33 /* StrandRig.swift */,
+				4A41F4FD38F24690D30E1B81 /* Assets */,
+			);
+			name = Stage3D;
+			path = iOS/Stage3D;
+			sourceTree = "<group>";
+		};
+		BF70EF75E135B2DE683F7CED /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				2A64938CB9D2AD34D7FAE318 /* Assets.xcassets */,
+				630D27CC0259F5F7080C316A /* PrivacyInfo.xcprivacy */,
+				F7C6BAB971A383FFEACF918E /* Audio */,
+			);
+			name = Resources;
+			path = iOS/Resources;
+			sourceTree = "<group>";
+		};
+		C92667D0B822BEBBD6B45480 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				075F285E0F1585007AC7DE34 /* SaiboPanchuan.app */,
+				875A8EC28B2D1D4ED2A9DF51 /* SaiboWatch.app */,
+				EF9E894D27B433E79FA5CC51 /* SaiboWidgets.appex */,
+				8AEC5F2A1278A3971E0C03BF /* WalnutLab.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C974253F5857E29FCA061F41 /* Watch */ = {
+			isa = PBXGroup;
+			children = (
+				3F4AF7B132FAB296DE2847AC /* Assets.xcassets */,
+				088B7C0653DE6F6BED45CE3C /* mokugyo-hit.wav */,
+				2BA45AD422A2CEBDCF55B707 /* PrivacyInfo.xcprivacy */,
+				50C00F2B03E5412DC407BF20 /* SaiboWatchApp.swift */,
+			);
+			path = Watch;
+			sourceTree = "<group>";
+		};
+		F7C6BAB971A383FFEACF918E /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				EE286800475A41471923A902 /* mokugyo-hit.wav */,
+				0D574B6C4ED1045AA1BC0005 /* muyu-deep.wav */,
+				BC3EB90085268FDE8F2CB420 /* muyu-temple.wav */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		F93D25A91D0783FE4707FC61 /* Walnut3D */ = {
+			isa = PBXGroup;
+			children = (
+				F26962ECB8CEE8998119B5C2 /* PalmRig.swift */,
+				8F5455C64D982EB7477EFF1E /* WalnutFeel.swift */,
+				7D19AD0222C7C4906B37B653 /* WalnutModel.swift */,
+				CE0B0FB1F705E9AC8BC17F6F /* WalnutScene.swift */,
+				361F342A1B261E1B71373E8F /* WalnutStage.swift */,
+				B4401EE93039B04D3A4F49DC /* Assets */,
+			);
+			name = Walnut3D;
+			path = iOS/Walnut3D;
+			sourceTree = "<group>";
+		};
+		FF4348460B8325BD79453E37 /* WalnutLab */ = {
+			isa = PBXGroup;
+			children = (
+				D2681F7F1FFC5552F754DD5D /* Assets.xcassets */,
+				2E0A7578122A6FEE4C277129 /* WalnutLabApp.swift */,
+			);
+			name = WalnutLab;
+			path = iOS/WalnutLab;
+			sourceTree = "<group>";
+		};
+		FFBE2421B51463924A8ED237 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				7F3878EF3314E9134FF0D22F /* ArchiveViews.swift */,
+				491934DE52F5783ECF98F5A6 /* BeadMotion.swift */,
+				C916FB9F9F6B64555A38773D /* CloudBackup.swift */,
+				472FADF7C7C28510EAFF0D84 /* CollectionProfile.swift */,
+				056BFE54548AB2E5E991A384 /* DeskView.swift */,
+				980B04E5A53BF7E0D56BA134 /* GameControls.swift */,
+				7823EBD59890A7DE623302A7 /* GameDrawing.swift */,
+				D19C072B49E1CCD21C60A51B /* GameState.swift */,
+				1D3A7635876949A25CCB6FD4 /* GameView.swift */,
+				367B5877A35DC2725DDD42E1 /* Journal.swift */,
+				38D2259B9BA95B454ECDC967 /* KeepsakeStore.swift */,
+				5A8BE5AFA69DFE1A7E90BA00 /* KeepsakeViews.swift */,
+				7C223EF1345E74AAD5A61D4C /* LiveSession.swift */,
+				DE27D59FECCD17929A21A72D /* PatinaRules.swift */,
+				1CB37D1CE88840FDED378F51 /* PatinaSound.swift */,
+				C5134488C5142334CF7033CC /* Practice.swift */,
+				4F7425B7EB24108554280378 /* RitualViews.swift */,
+				2EBFC5974D30B893B9247E4C /* SaiboPanchuanApp.swift */,
+				1EE66FF6C0570FCF7B68F676 /* Seasons.swift */,
+				12608B3B90AC27EC11455AED /* ShareCard.swift */,
+				98F7ECC4FBC23380F0BE8E4D /* Soundscape.swift */,
+				85757DA298ED8F9B3F4934A5 /* WalnutPhysics.swift */,
+				8C26B4994446B66B9A628BBE /* WatchReceipts.swift */,
+				C0D4701410B0CA489FF8FF1A /* WatchSync.swift */,
+			);
+			name = Sources;
+			path = iOS/Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		52AB078B750B982BF872DD4C /* SaiboWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FFAA38006BB1C826ECC71EE9 /* Build configuration list for PBXNativeTarget "SaiboWidgets" */;
+			buildPhases = (
+				9505B7A9130639C868A06F79 /* Sources */,
+				C33017FE4D3002C312DBC72E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SaiboWidgets;
+			packageProductDependencies = (
+			);
+			productName = SaiboWidgets;
+			productReference = EF9E894D27B433E79FA5CC51 /* SaiboWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		6863DCBFB25A5D59B468100D /* WalnutLab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3ED7E96576F063D7F2F43526 /* Build configuration list for PBXNativeTarget "WalnutLab" */;
+			buildPhases = (
+				A1865C8B554F71CD571EB60A /* Sources */,
+				051E1DC7F52E276FAA083044 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WalnutLab;
+			packageProductDependencies = (
+			);
+			productName = WalnutLab;
+			productReference = 8AEC5F2A1278A3971E0C03BF /* WalnutLab.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B823E40D1984A71EB4C2ED2F /* SaiboPanchuan */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB3196EEA1DD259746EA53CA /* Build configuration list for PBXNativeTarget "SaiboPanchuan" */;
+			buildPhases = (
+				921C58D23CEEC978C771A0A0 /* Sources */,
+				06639630BF1E44052C05352A /* Resources */,
+				62F9EA5A478790802650D977 /* Embed Foundation Extensions */,
+				8BB345593CBD4DB20E82A9BB /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				15B3F60C461E19872320ABF7 /* PBXTargetDependency */,
+				E1D4AF139DDB1F95D0E7C2FF /* PBXTargetDependency */,
+			);
+			name = SaiboPanchuan;
+			packageProductDependencies = (
+			);
+			productName = SaiboPanchuan;
+			productReference = 075F285E0F1585007AC7DE34 /* SaiboPanchuan.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B9B69A629501F31DB4D63979 /* SaiboWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5889C2B3D6F2283E8426CB60 /* Build configuration list for PBXNativeTarget "SaiboWatch" */;
+			buildPhases = (
+				6F45D39FF883841028E1E7D7 /* Sources */,
+				4EDF5F9CC00C8CD599E8F896 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SaiboWatch;
+			packageProductDependencies = (
+			);
+			productName = SaiboWatch;
+			productReference = 875A8EC28B2D1D4ED2A9DF51 /* SaiboWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A62C986555DEC68164406656 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					52AB078B750B982BF872DD4C = {
+						DevelopmentTeam = GQ88TJ8DVY;
+					};
+					6863DCBFB25A5D59B468100D = {
+						DevelopmentTeam = GQ88TJ8DVY;
+					};
+					B823E40D1984A71EB4C2ED2F = {
+						DevelopmentTeam = GQ88TJ8DVY;
+					};
+					B9B69A629501F31DB4D63979 = {
+						DevelopmentTeam = GQ88TJ8DVY;
+					};
+				};
+			};
+			buildConfigurationList = 4E7CA635F9CC80EF70685FC5 /* Build configuration list for PBXProject "SaiboPanchuan" */;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = 721431EA939134184B044667;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C92667D0B822BEBBD6B45480 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B823E40D1984A71EB4C2ED2F /* SaiboPanchuan */,
+				B9B69A629501F31DB4D63979 /* SaiboWatch */,
+				52AB078B750B982BF872DD4C /* SaiboWidgets */,
+				6863DCBFB25A5D59B468100D /* WalnutLab */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		051E1DC7F52E276FAA083044 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				02FF074F3FD6F27CC94F8DBE /* Assets.xcassets in Resources */,
+				F997B5EE70549263E04E3E11 /* cloth-color.png in Resources */,
+				5A706B7F35127C819B508617 /* cloth-normal.png in Resources */,
+				A78B11472A328491C827E108 /* contact.png in Resources */,
+				F06B9DBAA21B7E9E37994402 /* walnut-a-normal.png in Resources */,
+				3D15D001A975581FF0FBF0BC /* walnut-a-relief.png in Resources */,
+				8A92D07B26B5D6070BA7B223 /* walnut-a.mesh in Resources */,
+				EEFCA8D9120FCBF92A54899A /* walnut-b-normal.png in Resources */,
+				F5AF118E485332C07A6214B9 /* walnut-b-relief.png in Resources */,
+				3A6081E9BB8A57E7E1E73DBB /* walnut-b.mesh in Resources */,
+				B20719BFD8D324ED974AF62A /* walnut-bing-mid.wav in Resources */,
+				816B7AC04DCA186FBB98568E /* walnut-bing-new.wav in Resources */,
+				02EAF6E4EFA54BBDF4803F87 /* walnut-bing-old.wav in Resources */,
+				798BEC7093B307ECB2A7E36E /* walnut-jia-mid.wav in Resources */,
+				95E8F14B02FC373867BE355F /* walnut-jia-new.wav in Resources */,
+				EEC6EBA40E65C9B3DA4DEC9E /* walnut-jia-old.wav in Resources */,
+				93751BC25B91730B940B16DB /* walnut-yi-mid.wav in Resources */,
+				5A8D5F98202C98A50CC4521D /* walnut-yi-new.wav in Resources */,
+				57C9B61F29C37A31DC2BE6DD /* walnut-yi-old.wav in Resources */,
+				EB68E67BA825B615EF5AD906 /* walnut-zhen-mid.wav in Resources */,
+				F445B3E104106782CFE71336 /* walnut-zhen-new.wav in Resources */,
+				36EF730E8D6C6101339A68E4 /* walnut-zhen-old.wav in Resources */,
+				E953EB838DEB8175851AA1CD /* window-light.png in Resources */,
+				1992F1AB3457149DA6F20D92 /* window-shade.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		06639630BF1E44052C05352A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2560FFF00F08B775D3CF11C5 /* Assets.xcassets in Resources */,
+				466BD284056D8EDCDE6F7BF7 /* PrivacyInfo.xcprivacy in Resources */,
+				673C7662CF014408D1351FB4 /* agarwood-1-normal.png in Resources */,
+				51DE7D714B25143D78D37968 /* agarwood-1-relief.png in Resources */,
+				6CD8913070891A11C000AAE0 /* agarwood-2-normal.png in Resources */,
+				1AC1B3CB64CCD168AD42F67D /* agarwood-2-relief.png in Resources */,
+				BCEC563C6B032D95F8D12939 /* agarwood-3-normal.png in Resources */,
+				ADCD772B4C45B371854399AA /* agarwood-3-relief.png in Resources */,
+				C9CE33E6B53E91BE3804C87F /* amber-1-normal.png in Resources */,
+				B65E0A6DA413FBDC80061F63 /* amber-1-relief.png in Resources */,
+				4718BBDF8B6EAFF7FCEFB020 /* amber-2-normal.png in Resources */,
+				21682133552E39DE9AFB78F5 /* amber-2-relief.png in Resources */,
+				B58083FB757A174C3BDEC55C /* amber-3-normal.png in Resources */,
+				DE70692DF16310DDB0FAF445 /* amber-3-relief.png in Resources */,
+				5F0DA11A59CEF420182781A4 /* bank-agarwood-mid.wav in Resources */,
+				250463F259B8EF3AD3B311AE /* bank-agarwood-new.wav in Resources */,
+				CCF1DB1EB259C77966D3D46E /* bank-agarwood-old.wav in Resources */,
+				712465AA6846FCB85021CBB2 /* bank-amber-mid.wav in Resources */,
+				F6AD536CF36FBBF1C50F67A1 /* bank-amber-new.wav in Resources */,
+				2F92E8477605FEED3C93708C /* bank-amber-old.wav in Resources */,
+				49E752A12B54790B588C8414 /* bank-bodhi-mid.wav in Resources */,
+				A1F515A328803FED47FAC784 /* bank-bodhi-new.wav in Resources */,
+				9E1347B897140FBE7417475E /* bank-bodhi-old.wav in Resources */,
+				CF5FA9CE72CAF27227F8374A /* bank-gourd-mid.wav in Resources */,
+				F395B7FA6088B60DC2C46C64 /* bank-gourd-new.wav in Resources */,
+				4BE7B477A2E78F5BADB446A4 /* bank-gourd-old.wav in Resources */,
+				A761595A22C59C0A7846CF6F /* bank-olive-mid.wav in Resources */,
+				8B0C01A2828820846B8187CD /* bank-olive-new.wav in Resources */,
+				25CFF169EE2A955A05901AEB /* bank-olive-old.wav in Resources */,
+				B0D8329BFA267B5B34D5901E /* bank-sandalwood-mid.wav in Resources */,
+				4DF12C0E38B80FD6F913FFB7 /* bank-sandalwood-new.wav in Resources */,
+				6C4AB24B5CEC2CE439F397B5 /* bank-sandalwood-old.wav in Resources */,
+				15CAF3AE53A0F0E85C2F7D29 /* bank-turquoise-mid.wav in Resources */,
+				9197E1540A192E4C01EEC750 /* bank-turquoise-new.wav in Resources */,
+				EFE41A68DB6B0F78DB116B5A /* bank-turquoise-old.wav in Resources */,
+				ACDF41BAD4B4EF3CDEF598BD /* bank-vajra-mid.wav in Resources */,
+				5F89FE0126B995DB4DF73635 /* bank-vajra-new.wav in Resources */,
+				982B985A80CB48D58D4739C2 /* bank-vajra-old.wav in Resources */,
+				AB0ABAFC87300E11EBCE884A /* bank-walnut-mid.wav in Resources */,
+				A34E2F4175E4CF35361C5F42 /* bank-walnut-new.wav in Resources */,
+				C8DD6E0F1668A18D47C2F436 /* bank-walnut-old.wav in Resources */,
+				05EF946251827B9F7ACE5C6A /* bead.smsh in Resources */,
+				164204D79DC8413507AB43DA /* bodhi-1-late.png in Resources */,
+				235C81219B6760300C80A275 /* bodhi-1-normal.png in Resources */,
+				2E45373DFC76233A1F1AA178 /* bodhi-1-relief.png in Resources */,
+				533A8A21B9EF7EA06FE866C3 /* bodhi-2-late.png in Resources */,
+				97399D600B4A87C82A18A18A /* bodhi-2-normal.png in Resources */,
+				7D9176FAA93AB703FF338354 /* bodhi-2-relief.png in Resources */,
+				1E30F268F4D2132E5C458DA3 /* bodhi-3-late.png in Resources */,
+				84A9595659D992D3A3CA4246 /* bodhi-3-normal.png in Resources */,
+				C17B1379ED5C735270AB53EF /* bodhi-3-relief.png in Resources */,
+				D1F067D928A985AB934CA4F7 /* cloth-color.png in Resources */,
+				F3C9E8299438C7941AB7F278 /* cloth-normal.png in Resources */,
+				6DB03BE504D3D44F776412F0 /* contact.png in Resources */,
+				253A9F6E7FDD30D2A00D881C /* fish-normal.png in Resources */,
+				54AD42810D357A130DAEA26A /* fish-relief.png in Resources */,
+				3DA4166CC6E473F576F6EAFF /* fish.smsh in Resources */,
+				33F5C9BFF22DCBA40A7B7865 /* gourd-normal.png in Resources */,
+				97B0EDC4EB38239D7C7FFD2F /* gourd-relief.png in Resources */,
+				5CCF4D165BD2EC1051B6EA8A /* gourd.smsh in Resources */,
+				D64CE5214B05E1A8CF2276CD /* mallet-normal.png in Resources */,
+				E1A560D88624F8A416C81889 /* mallet-relief.png in Resources */,
+				27E11882FFC0435D239C705A /* mallet.smsh in Resources */,
+				0ED02C2C8B986889AD82FCFE /* mokugyo-hit.wav in Resources */,
+				C30D98BA74B8ACF079F10F19 /* muyu-deep.wav in Resources */,
+				55EB25D0291BBF7714C3947E /* muyu-temple.wav in Resources */,
+				4139D6D0F7A19A431F33F569 /* olive-1-normal.png in Resources */,
+				308A931B017D15FCD75FA022 /* olive-1-relief.png in Resources */,
+				A84CE4F6634D053382018347 /* olive-2-normal.png in Resources */,
+				111B91CFB4444FB3A2B89A9D /* olive-2-relief.png in Resources */,
+				BF35D4328E28B1A79B806316 /* olive-3-normal.png in Resources */,
+				0209A30F6EE28E795CF21B3F /* olive-3-relief.png in Resources */,
+				6917355A072915D23E408CC4 /* olive.smsh in Resources */,
+				984698A579893AA3478FBEE0 /* recipes.json in Resources */,
+				FE184824C7DD135CCCEFF31E /* sandalwood-1-normal.png in Resources */,
+				61FE4C1C691DC73C90FEFCE7 /* sandalwood-1-relief.png in Resources */,
+				0CC4E00EA6BC53957B79AF94 /* sandalwood-2-normal.png in Resources */,
+				51E8200B7F1B7A01F4322F76 /* sandalwood-2-relief.png in Resources */,
+				CA676499CFD3F32BBA5E37A2 /* sandalwood-3-normal.png in Resources */,
+				505F97E94880ADF67E49F8E8 /* sandalwood-3-relief.png in Resources */,
+				0EEF7FDF894752E6F98D28C3 /* turquoise-1-normal.png in Resources */,
+				FD7DCF03BD8CD1427A7D4ADE /* turquoise-1-relief.png in Resources */,
+				8042913846A46AAFEE4CC9BA /* turquoise-2-normal.png in Resources */,
+				87FD2FFE2F4DB43A59835D65 /* turquoise-2-relief.png in Resources */,
+				B2635CF79EC50C584F7AE21F /* turquoise-3-normal.png in Resources */,
+				B56C5A003F1087B565098479 /* turquoise-3-relief.png in Resources */,
+				D35CA0FB8C612D40856B812A /* vajra-1-normal.png in Resources */,
+				BCC6747545C68F7EC9F5C114 /* vajra-1-relief.png in Resources */,
+				70821F53C56A0C35175FF7F0 /* vajra-2-normal.png in Resources */,
+				B67404EC53F82ED6D12A5CB8 /* vajra-2-relief.png in Resources */,
+				6CC3E59EFBEC14670EA0EE48 /* vajra-3-normal.png in Resources */,
+				62C342BB5A52D8DE0D0CFE46 /* vajra-3-relief.png in Resources */,
+				6E9CD3659B58655A3069CAF5 /* vajra.smsh in Resources */,
+				8E8EE7A5BC7A2CC663B102D3 /* walnut-a-normal.png in Resources */,
+				92B68B227DE5FF3CCDE31EBB /* walnut-a-relief.png in Resources */,
+				16737A26021E94E35C23DE3F /* walnut-a.smsh in Resources */,
+				BA8F6286B5B9098685470221 /* walnut-b-normal.png in Resources */,
+				34698B35DD805CCF67861916 /* walnut-b-relief.png in Resources */,
+				26387183F89FD05606696ED7 /* walnut-b.smsh in Resources */,
+				A1D6BC25BC49CDE15B5AF796 /* window-light.png in Resources */,
+				477B72D20909309C528A2328 /* window-shade.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4EDF5F9CC00C8CD599E8F896 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D9A0EA40EFFB64DC96CE4C27 /* Assets.xcassets in Resources */,
+				E3DFA0D2C35418F9539D9EAF /* PrivacyInfo.xcprivacy in Resources */,
+				021C4601E1022E042624780D /* mokugyo-hit.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C33017FE4D3002C312DBC72E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B73A10FDF22C8E2DABE87622 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6F45D39FF883841028E1E7D7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				38EB57640AE88A4B26101893 /* SaiboWatchApp.swift in Sources */,
+				04ECC81982D1204E2ED29A25 /* SharedSnapshot.swift in Sources */,
+				3287E9EBF1C7378C174EB5CD /* WatchMessage.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		921C58D23CEEC978C771A0A0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				93F6347D06117168F3904961 /* ArchiveViews.swift in Sources */,
+				6A0169EEF227BE0765F542BC /* BeadMotion.swift in Sources */,
+				FC19D150C2416613464E52F1 /* CloudBackup.swift in Sources */,
+				C953AF8FC588063EE8336263 /* CollectionProfile.swift in Sources */,
+				5C6502311A2E7536FE07B9B6 /* DeskView.swift in Sources */,
+				AF1E6B20290A3246FAD08B95 /* GameControls.swift in Sources */,
+				9C37E08CE5C3573DBB32AE76 /* GameDrawing.swift in Sources */,
+				3EBE7A56BCA0167CECDE46DD /* GameState.swift in Sources */,
+				483A006822EE5A8C2D35779D /* GameView.swift in Sources */,
+				5D5BEA1C21C71A7CBA41BB66 /* HandRigs.swift in Sources */,
+				D2B48156DEB3DA9AF1EEF3C1 /* Journal.swift in Sources */,
+				59F64A4D62D4F6F633C3240E /* KeepsakeStore.swift in Sources */,
+				8B71815C050C99E1F63A9875 /* KeepsakeViews.swift in Sources */,
+				3A33C32FAA863CE906C30AD1 /* LiveSession.swift in Sources */,
+				CF6084CF3606D815FAEADD66 /* PalmRig.swift in Sources */,
+				D40F34B13EC6A6DEB383376A /* PanchuanActivity.swift in Sources */,
+				DD1499929B5C50BE2ED6B367 /* PatinaRules.swift in Sources */,
+				D2DA6BDC9F4177273DE5CD57 /* PatinaSound.swift in Sources */,
+				E28A20F5DC20FA412FC2B823 /* Practice.swift in Sources */,
+				8C2E9B8BFC043F8B17BF4439 /* RitualViews.swift in Sources */,
+				00ECA1F8FB3FD282E08A58D6 /* SaiboPanchuanApp.swift in Sources */,
+				0CACC61206ECDFFC8BCF1FB5 /* Seasons.swift in Sources */,
+				982536CEF9CE6BC9258C3E22 /* ShareCard.swift in Sources */,
+				C7B945FC32FFFAF26F64EF40 /* SharedSnapshot.swift in Sources */,
+				888AC9747B878119138843DA /* Soundscape.swift in Sources */,
+				0CD1D769081FE04424FDA48E /* StageAlbum.swift in Sources */,
+				D0EE68EFF847FEC3B2513867 /* StageAssets.swift in Sources */,
+				275F629C8B9017D6F4AE7C96 /* StageFeel.swift in Sources */,
+				90AFD784D2D8F1AEF002FB4D /* StageHands.swift in Sources */,
+				1327B6E1D8B8A82E0BF1D14B /* StageScene.swift in Sources */,
+				D3269F16FDE05CBAA974FF21 /* StageStudio.swift in Sources */,
+				A53B8B91A7DD4A94D6AAEBDE /* StageSurface.swift in Sources */,
+				CAB653B550AA300C36748DF8 /* StageView.swift in Sources */,
+				4B33CEC7ADAF8108E339A775 /* StrandRig.swift in Sources */,
+				ACBE0D2381F13A766C3BDC1A /* WalnutPhysics.swift in Sources */,
+				55423EBC732947FA8273C786 /* WatchMessage.swift in Sources */,
+				752D5ABCC089C71251FB94F1 /* WatchReceipts.swift in Sources */,
+				C1D5BDE0E437DDCC644BEEAD /* WatchSync.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9505B7A9130639C868A06F79 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC3A89CBA38CFAF5FAEC118B /* PanchuanActivity.swift in Sources */,
+				AB466D69A02C639F255F6D72 /* SaiboWidgets.swift in Sources */,
+				D77BB4A52EFF317631AFAB6E /* SharedSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1865C8B554F71CD571EB60A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84808CA3B6190A4C63EC321B /* PalmRig.swift in Sources */,
+				239CB6F30695210F3623104A /* WalnutFeel.swift in Sources */,
+				AC0405E83C693C1A655B98D9 /* WalnutLabApp.swift in Sources */,
+				690DAB140EBEE4A66C25EBE6 /* WalnutModel.swift in Sources */,
+				A51FFABBCDF1E20AB6375875 /* WalnutScene.swift in Sources */,
+				56953C4941F79B7209E5DDA9 /* WalnutStage.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		15B3F60C461E19872320ABF7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 52AB078B750B982BF872DD4C /* SaiboWidgets */;
+			targetProxy = 3974F4D1DDEA197FB5532359 /* PBXContainerItemProxy */;
+		};
+		E1D4AF139DDB1F95D0E7C2FF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B9B69A629501F31DB4D63979 /* SaiboWatch */;
+			targetProxy = 95F31CBF55947A27868AEFD6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0765F7DF87B311E0D3502521 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widgets/SaiboWidgets.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "赛博盘串";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yunxin.saibopanchuan.widgets;
+				PRODUCT_NAME = SaiboWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		2163BBA695A3C5313E24FF0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = iOS/Config/SaiboPanchuan.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COMPRESS_PNG_FILES = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS/Config/App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "赛博盘串";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "保存盘玩分享卡到相册，方便发朋友圈。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yunxin.saibopanchuan;
+				PRODUCT_NAME = "赛博盘串";
+				SDKROOT = iphoneos;
+				STRIP_PNG_TEXT = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		2F433F8A8CFDBE8778BBFED9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 7;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = GQ88TJ8DVY;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 2.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		3AEBACA699CD8E0D579965B5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widgets/SaiboWidgets.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "赛博盘串";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yunxin.saibopanchuan.widgets;
+				PRODUCT_NAME = SaiboWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		736BD06E4A8150511766FA95 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = iOS/Config/SaiboPanchuan.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COMPRESS_PNG_FILES = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS/Config/App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "赛博盘串";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "保存盘玩分享卡到相册，方便发朋友圈。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yunxin.saibopanchuan;
+				PRODUCT_NAME = "赛博盘串";
+				SDKROOT = iphoneos;
+				STRIP_PNG_TEXT = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		928539319444137F6A52A62F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "核桃试手";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yunxin.walnutlab;
+				PRODUCT_NAME = "核桃试手";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D4864D0406BF459623B23415 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Watch/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "赛博盘串";
+				PRODUCT_BUNDLE_IDENTIFIER = com.yunxin.saibopanchuan.watchkitapp;
+				PRODUCT_NAME = "赛博盘串";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		F46DECF511349AFD7E2A7865 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "核桃试手";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yunxin.walnutlab;
+				PRODUCT_NAME = "核桃试手";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		FBB81283A2D566B1503C8EF9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Watch/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "赛博盘串";
+				PRODUCT_BUNDLE_IDENTIFIER = com.yunxin.saibopanchuan.watchkitapp;
+				PRODUCT_NAME = "赛博盘串";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		FC4B2D5C66214A5D6F6D773B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 7;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = GQ88TJ8DVY;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 2.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3ED7E96576F063D7F2F43526 /* Build configuration list for PBXNativeTarget "WalnutLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F46DECF511349AFD7E2A7865 /* Debug */,
+				928539319444137F6A52A62F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4E7CA635F9CC80EF70685FC5 /* Build configuration list for PBXProject "SaiboPanchuan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FC4B2D5C66214A5D6F6D773B /* Debug */,
+				2F433F8A8CFDBE8778BBFED9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5889C2B3D6F2283E8426CB60 /* Build configuration list for PBXNativeTarget "SaiboWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4864D0406BF459623B23415 /* Debug */,
+				FBB81283A2D566B1503C8EF9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BB3196EEA1DD259746EA53CA /* Build configuration list for PBXNativeTarget "SaiboPanchuan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				736BD06E4A8150511766FA95 /* Debug */,
+				2163BBA695A3C5313E24FF0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FFAA38006BB1C826ECC71EE9 /* Build configuration list for PBXNativeTarget "SaiboWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0765F7DF87B311E0D3502521 /* Debug */,
+				3AEBACA699CD8E0D579965B5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A62C986555DEC68164406656 /* Project object */;
+}
